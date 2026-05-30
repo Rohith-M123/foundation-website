@@ -1,0 +1,6 @@
+{
+  "name": "HopeBridge Foundation",
+  "description": "A modern NGO dedicated to supporting orphaned children through education, healthcare, shelter, emotional support, and skill development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
